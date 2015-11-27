@@ -2,7 +2,8 @@
 HTML 엘리먼트가 가지고 있는 id, name 애트리뷰트의 네이밍 규칙을 설명한다.
 
 ## 출처
-이 위키에 기술되는 HTML 태그와 태그의 타입은 w3c 표준에 준한다. http://www.w3schools.com/tags/[HTML Reference]
+이 위키에 기술되는 HTML 태그와 태그의 타입은 w3c 표준에 준한다.
+[HTML element tags](http://www.w3schools.com/tags/)
 
 ## 공통규칙
 * 영어로만 시작한다.
