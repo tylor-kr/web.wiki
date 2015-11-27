@@ -24,7 +24,7 @@ HTML 엘리먼트가 가지고 있는 id, name 애트리뷰트의 네이밍 규�
 새로운 위키 이름을 입력 받는 'text' 타입의 'input' : txt_wiki_nm
 <input type="text" id="txt_wiki_nm">
 ```
-* 네이밍에는 Prefix, Sufix 그리고 Subfix를 최대한 활용하며 사용하고자 하는 것이 없을 때에는 추가 후 사용한다.
+* 네이밍에는 Prefix, Suffix 그리고 Subfix를 최대한 활용하며, 사용하고자 하는 것이 없을 때에는 추가 후 사용한다.
 
 ## Prefix
 * `<form>` : form
@@ -38,3 +38,5 @@ HTML 엘리먼트가 가지고 있는 id, name 애트리뷰트의 네이밍 규�
 * `<table>` : tbl
 * `<thead>` : thd
 * `<tbody>` : tbd
+
+## 
