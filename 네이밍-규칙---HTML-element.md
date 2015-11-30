@@ -38,5 +38,6 @@ HTML 엘리먼트가 가지고 있는 id, name 애트리뷰트의 네이밍 규�
 * `<table>` : tbl
 * `<thead>` : thd
 * `<tbody>` : tbd
+* `<span>`  : span
 
 ## 
